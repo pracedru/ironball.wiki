@@ -7,12 +7,13 @@ During the match the players are worn down by their injuries.
 When players score or when they are disabled their Individualization is is shown.
 ## Team management
 Before each match the team management is done.
+The economy of the game is expressed here. 
 The players can be upgraded by expending the teams credits on either training or bionic upgrades. 
 After each match the players regress according to the extent of their injuries in the previous match.
 After each match the players age 1 year. The older the player gets, the more the injuries affect them. Their initial age impacts their initial progression. A 20 year old player will initially be weaker than a 30 year old player. Once the player exceeds 35 years they can be expected to collapse on the arena mid game. 
  
 ## Team Individualization
-The user can setup their own team with unique names, faces, ages and genders.
+The user can setup their own team with unique names, faces, ages and genders. This shall give the users a way to express them selves individually.
 
 ## Lore
 The universe is in a dystopic future. 
