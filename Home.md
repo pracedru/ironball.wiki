@@ -1,4 +1,5 @@
 Welcome to the ironball wiki!
-[[Mythology|mythology]]
-[[Development|development]]
-[[Installation|installation]]
+
+[[Mythology|mythology]] <br/>
+[[Development|development]] <br/>
+[[Installation|installation]] <br/>
