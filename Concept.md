@@ -8,3 +8,4 @@ During the match the players are worn down
 ## Lore
 The universe is in a dystopic future. 
 The story is to focus on the objectification of the players in elite sports.
+[[Mythology|mythology]] 
