@@ -1,6 +1,11 @@
-[[Introduction|intro]] </br>
-[[Manager|manager]] </br>
-[[Subversion|subversion]] </br>
-[[MixedWithLife|mix]] </br>
-[[Human dominance|dominance]] </br>
-[[AI extinction|aix]] </br>
+[[Introduction|intro]] 
+
+[[Manager|manager]] 
+
+[[Subversion|subversion]] 
+
+[[MixedWithLife|mix]] 
+
+[[Human dominance|dominance]] 
+
+[[AI extinction|aix]] 
